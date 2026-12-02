@@ -19,7 +19,7 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 
-Route::get('/hello', function () {
+Route::get('/Hello React', function () {
     return response()->json([
         'message' => 'REST API pertama berhasil'
     ]);
